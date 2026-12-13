@@ -31,11 +31,9 @@ Fine-tuning하는 방법을 연구한 프로젝트입니다.
 | `finetune_sobel_perc.py` | Sobel + Perceptual(LPIPS) loss 기반 fine-tuning |
 | `finetune_final.py` | 구조 수정(hf_branch) + confidence + Sobel + Perceptual + FFT 결합 fine-tuning |
 | `finetune_seq.py` | 순차적(sequential) fine-tuning — ft_sobel_perc 체크포인트에서 hf_branch+FFT 추가 학습 |
-| `finetune_conf.py` | Confidence loss 기반 fine-tuning (ablation, 5개 변형 — 효과 미미로 실패 사례) |
 | `eval_psnr_ssim.py` | PSNR / SSIM 측정 |
 | `eval_final.py` | LOL eval15 각도별(10°~30°) Inlier Ratio 평가 |
 | `eval_night_final.py` | 야간 실측 11쌍(easy/mid/hard) Inlier Ratio 평가 |
-| `visualize_matches.py` | 매칭 시각화(match-line, inlier ratio) figure 생성 |
 | `blocks.py` | LIVENet 모델 구조 (hf_branch 추가 버전) |
 | `blocks_backup.py` | LIVENet 모델 구조 (원본) |
 
