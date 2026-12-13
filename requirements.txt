@@ -1,0 +1,11 @@
+# 코드에서 실제로 import하는 패키지 (버전은 환경에 맞게 설치)
+# 테스트 환경: Python 3.10, PyTorch 2.6.0+cu124
+torch
+torchvision
+numpy
+opencv-python
+lpips
+tqdm
+
+# LoFTR은 이 레포에 포함되어 있지 않습니다.
+# https://github.com/zju3dv/LoFTR 를 clone해 src/ 경로로 두고 가중치를 내려받아 사용하세요.
